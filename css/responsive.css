@@ -1,0 +1,72 @@
+/* =========================================================
+   LeonidaGuide — responsive layout
+   Desktop: sidebar left, map fills the rest.
+   ≤ 900px: sidebar becomes a slide-out panel, info panel a bottom sheet.
+   ========================================================= */
+
+@media (max-width: 1200px) {
+  :root { --sidebar-w: 340px; }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    position: fixed; left: 0; top: 0; bottom: 0; z-index: 700;
+    width: min(380px, 92vw);
+    transform: translateX(-102%);
+    transition: transform 240ms var(--ease);
+  }
+  .sidebar-open .sidebar { transform: none; }
+  .sb-close { display: inline-grid; }
+  .scrim { z-index: 650; }
+
+  .mobile-cats {
+    position: absolute; left: 12px; top: 12px; z-index: 500;
+    display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px;
+    border-radius: var(--radius-pill); border: 1px solid var(--pink); background: rgba(69,36,72,.94); color: #fff;
+    font-weight: 700; font-size: 14px; box-shadow: var(--shadow-sm);
+  }
+  .map-controls { top: 12px; right: 12px; }
+  .dataset-banner { top: 64px; }
+
+  .info-panel {
+    left: 0; right: 0; bottom: 0; top: auto; width: 100%;
+    max-height: 72vh; border-radius: 22px 22px 0 0;
+    transform: translateY(30px);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .info-panel.open { transform: none; }
+  .panel-head { position: relative; padding-top: 22px; }
+  .panel-head::before { content: ''; position: absolute; top: 8px; left: 50%; width: 40px; height: 4px; margin-left: -20px; border-radius: 4px; background: rgba(255,255,255,.35); }
+
+  .topbar { padding: 10px 14px; gap: 10px; }
+  .topbar .topnav { display: none; }
+  .top-menu { display: inline-grid; margin-left: auto; }
+
+  .tracker-summary { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .summary-stats { width: 100%; }
+  .estimate-note { text-align: left; }
+  .page-hero { flex-direction: column; align-items: flex-start; }
+  .hero-stat { justify-items: start; text-align: left; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 14px; }
+  .page-inner { padding: 20px 14px 56px; }
+  .summary-stats { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .stat { padding: 10px; }
+  .stat strong { font-size: 22px; }
+  .req { grid-template-columns: auto 1fr; gap: 8px 12px; }
+  .req-input { grid-column: 2; justify-self: start; }
+  .req-value { grid-column: 2; text-align: left; min-width: 0; margin-top: -4px; }
+  .req-group { padding: 14px; }
+  .entry-grid { grid-template-columns: 1fr; }
+  .danger-zone { flex-direction: column; align-items: stretch; }
+  .field.inline { grid-template-columns: 1fr; }
+  .ph-card { padding: 20px; }
+  .ph-card h2 { font-size: 19px; }
+  .map-placeholder { align-items: end; padding-bottom: 28px; }
+}
+
+@media (hover: none) {
+  .ctrl { width: 44px; height: 44px; }
+}

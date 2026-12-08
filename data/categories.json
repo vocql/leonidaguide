@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "groups": {
+    "locations": "Locations",
+    "activities": "Activities",
+    "collectibles": "Collectibles",
+    "vehicles": "Vehicles",
+    "exploration": "Exploration"
+  },
+  "categories": [
+    {
+      "id": "locations",
+      "name": "Locations",
+      "icon": "pin",
+      "color": "#754078",
+      "group": "locations",
+      "subcategories": [
+        { "id": "points-of-interest", "name": "Points of Interest" },
+        { "id": "atms", "name": "ATMs" },
+        { "id": "clubs", "name": "Clubs" },
+        { "id": "gyms", "name": "Gyms" },
+        { "id": "ammu-nation", "name": "Ammu-Nation" },
+        { "id": "other-important-locations", "name": "Other Important Locations" }
+      ]
+    },
+    {
+      "id": "robberies",
+      "name": "Robberies",
+      "icon": "mask",
+      "color": "#452448",
+      "group": "activities",
+      "subcategories": [
+        { "id": "banks", "name": "Banks" },
+        { "id": "big-banks", "name": "Big Banks" },
+        { "id": "payday-loans", "name": "Payday Loans" },
+        { "id": "low-end-jewelry-stores", "name": "Low-End Jewelry Stores" },
+        { "id": "high-end-jewelry-stores", "name": "High-End Jewelry Stores" },
+        { "id": "pawn-shops", "name": "Pawn Shops" },
+        { "id": "atms-towable", "name": "ATMs (Towable)" },
+        { "id": "convenience-stores", "name": "Convenience Stores" },
+        { "id": "fast-food", "name": "Fast Food" },
+        { "id": "liquor-stores", "name": "Liquor Stores" },
+        { "id": "contacts", "name": "Contacts" },
+        { "id": "safes", "name": "Safes" }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "name": "Vehicles",
+      "icon": "car",
+      "color": "#8E4F93",
+      "group": "vehicles",
+      "subcategories": [
+        { "id": "collectible-vehicles", "name": "Collectible Vehicles" },
+        { "id": "rare-vehicles", "name": "Rare Vehicles" },
+        { "id": "special-vehicles", "name": "Special Vehicles" },
+        { "id": "vehicle-locations", "name": "Vehicle Locations" }
+      ]
+    },
+    {
+      "id": "style",
+      "name": "Style",
+      "icon": "shirt",
+      "color": "#C76BAE",
+      "group": "locations",
+      "subcategories": [
+        { "id": "clothing-stores", "name": "Clothing Stores" },
+        { "id": "barbers", "name": "Barbers" },
+        { "id": "tattoo-shops", "name": "Tattoo Shops" },
+        { "id": "other-style-locations", "name": "Other Style Locations" }
+      ]
+    },
+    {
+      "id": "food-drink",
+      "name": "Food & Drink",
+      "icon": "cup",
+      "color": "#D9779F",
+      "group": "locations",
+      "subcategories": [
+        { "id": "restaurants", "name": "Restaurants" },
+        { "id": "fast-food", "name": "Fast Food" },
+        { "id": "bars", "name": "Bars" },
+        { "id": "other-food-locations", "name": "Other Food Locations" }
+      ]
+    },
+    {
+      "id": "standout-vehicles",
+      "name": "Standout Vehicles",
+      "icon": "star-car",
+      "color": "#B04E9C",
+      "group": "vehicles",
+      "subcategories": [
+        { "id": "unique-vehicles", "name": "Unique Vehicles" },
+        { "id": "rare-vehicle-spawns", "name": "Rare Vehicle Spawns" },
+        { "id": "special-vehicle-locations", "name": "Special Vehicle Locations" }
+      ]
+    },
+    {
+      "id": "exploration",
+      "name": "Exploration",
+      "icon": "compass",
+      "color": "#9C5FB5",
+      "group": "exploration",
+      "subcategories": [
+        { "id": "discoverable-locations", "name": "Discoverable Locations" },
+        { "id": "hidden-locations", "name": "Hidden Locations" },
+        { "id": "landmarks", "name": "Landmarks" },
+        { "id": "other-exploration-discoveries", "name": "Other Exploration Discoveries" }
+      ]
+    },
+    {
+      "id": "kentons-treasures",
+      "name": "Kenton's Treasures",
+      "icon": "chest",
+      "color": "#E68BC5",
+      "group": "collectibles",
+      "subcategories": [
+        { "id": "treasure-locations", "name": "Treasure Locations" },
+        { "id": "treasure-hunts", "name": "Treasure Hunts" },
+        { "id": "related-discoveries", "name": "Related Discoveries" }
+      ]
+    },
+    {
+      "id": "collectible-cards",
+      "name": "Collectible Cards",
+      "icon": "card",
+      "color": "#F06FB4",
+      "group": "collectibles",
+      "subcategories": [
+        { "id": "individual-card-locations", "name": "Individual Card Locations" },
+        { "id": "card-collections", "name": "Card Collections" },
+        { "id": "collection-progress", "name": "Collection Progress" }
+      ]
+    },
+    {
+      "id": "waink-locations",
+      "name": "WAiNK Locations",
+      "icon": "spark",
+      "color": "#D45DA8",
+      "group": "collectibles",
+      "subcategories": [
+        { "id": "waink-discoveries", "name": "WAiNK Discoveries" },
+        { "id": "waink-locations", "name": "WAiNK Locations" }
+      ]
+    },
+    {
+      "id": "ahol-street-art",
+      "name": "AHOL Street Art - Geographies of Trash",
+      "icon": "spray",
+      "color": "#F2A0CF",
+      "group": "collectibles",
+      "subcategories": [
+        { "id": "street-art-locations", "name": "Street Art Locations" },
+        { "id": "geographies-of-trash-collectibles", "name": "Geographies of Trash Collectibles" },
+        { "id": "collection-progress", "name": "Collection Progress" }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "icon": "ball",
+      "color": "#A66A9C",
+      "group": "activities",
+      "subcategories": [
+        { "id": "sports-locations", "name": "Sports Locations" },
+        { "id": "sports-activities", "name": "Sports Activities" },
+        { "id": "related-discoveries", "name": "Related Discoveries" }
+      ]
+    },
+    {
+      "id": "activities",
+      "name": "Activities",
+      "icon": "flag",
+      "color": "#B98AC9",
+      "group": "activities",
+      "subcategories": [
+        { "id": "available-activities", "name": "Available Activities" },
+        { "id": "activity-locations", "name": "Activity Locations" },
+        { "id": "other-challenges", "name": "Other Challenges" }
+      ]
+    },
+    {
+      "id": "stunts",
+      "name": "Stunts",
+      "icon": "ramp",
+      "color": "#C9539A",
+      "group": "activities",
+      "subcategories": [
+        { "id": "stunt-jumps", "name": "Stunt Jumps" },
+        { "id": "unique-stunt-locations", "name": "Unique Stunt Locations" },
+        { "id": "other-stunt-challenges", "name": "Other Stunt Challenges" }
+      ]
+    },
+    {
+      "id": "racing",
+      "name": "Racing",
+      "icon": "checkered",
+      "color": "#6A3C9E",
+      "group": "activities",
+      "subcategories": [
+        { "id": "race-locations", "name": "Race Locations" },
+        { "id": "racing-activities", "name": "Racing Activities" },
+        { "id": "other-racing-challenges", "name": "Other Racing Challenges" }
+      ]
+    },
+    {
+      "id": "illegal-operations",
+      "name": "Illegal Operations",
+      "icon": "briefcase",
+      "color": "#5B2E5F",
+      "group": "activities",
+      "subcategories": [
+        { "id": "illegal-business-locations", "name": "Illegal Business Locations" },
+        { "id": "operation-locations", "name": "Operation Locations" },
+        { "id": "related-discoveries", "name": "Related Discoveries" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+/* =========================================================
+   LeonidaGuide — theme tokens
+   Official palette:
+     Primary Purple #754078 · Deep Purple #452448 · Light Purple #A66A9C
+     Primary Pink #E68BC5 · Light Pink #F2B6D9 · Soft Pink #F8DCEC · White #FFFFFF
+   ========================================================= */
+
+:root {
+  --purple: #754078;
+  --purple-deep: #452448;
+  --purple-light: #A66A9C;
+  --pink: #E68BC5;
+  --pink-light: #F2B6D9;
+  --pink-soft: #F8DCEC;
+  --white: #FFFFFF;
+
+  /* surfaces (Vice Purple — default) */
+  --bg: #2a1430;
+  --bg-2: #341a3a;
+  --sidebar-a: #4b2850;
+  --sidebar-b: #3a1e3f;
+  --panel: #4a274f;
+  --panel-2: #573060;
+  --card: rgba(255, 255, 255, 0.06);
+  --card-hover: rgba(255, 255, 255, 0.1);
+  --line: rgba(242, 182, 217, 0.16);
+  --line-strong: rgba(242, 182, 217, 0.32);
+  --text: #ffffff;
+  --text-2: rgba(255, 255, 255, 0.78);
+  --text-3: rgba(248, 220, 236, 0.6);
+  --accent: var(--pink);
+  --accent-2: var(--pink-light);
+  --accent-ink: #3a1a3d;
+  --success: #F2B6D9;
+  --danger: #ff7a9c;
+
+  --grad-brand: linear-gradient(135deg, var(--purple) 0%, var(--pink) 100%);
+  --grad-sidebar: linear-gradient(180deg, var(--sidebar-a) 0%, var(--sidebar-b) 100%);
+  --grad-bar: linear-gradient(90deg, var(--purple-light), var(--pink), var(--pink-light));
+
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+  --shadow: 0 10px 30px rgba(20, 6, 24, 0.35);
+  --shadow-sm: 0 4px 14px rgba(20, 6, 24, 0.28);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --speed: 180ms;
+
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Oswald', 'Arial Narrow', 'Inter', sans-serif;
+
+  --sidebar-w: 380px;
+  --marker-scale: 1;
+}
+
+[data-theme="sunset"] {
+  --bg: #3b1d40;
+  --bg-2: #48244e;
+  --sidebar-a: #6a3a6e;
+  --sidebar-b: #4e2a54;
+  --panel: #5e3264;
+  --panel-2: #6e3c74;
+  --card: rgba(255, 255, 255, 0.09);
+  --card-hover: rgba(255, 255, 255, 0.14);
+  --line: rgba(248, 220, 236, 0.22);
+  --grad-sidebar: linear-gradient(180deg, #7a4280 0%, #573060 55%, #4a274f 100%);
+}
+
+[data-theme="midnight"] {
+  --bg: #170a1a;
+  --bg-2: #1f1022;
+  --sidebar-a: #2a142e;
+  --sidebar-b: #1d0e20;
+  --panel: #2b1530;
+  --panel-2: #361b3b;
+  --card: rgba(255, 255, 255, 0.05);
+  --card-hover: rgba(255, 255, 255, 0.08);
+  --line: rgba(230, 139, 197, 0.14);
+}
+
+[data-marker-size="compact"] { --marker-scale: .8; }
+[data-marker-size="large"] { --marker-scale: 1.22; }
+
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  transition-duration: 0ms !important;
+  animation-duration: 0ms !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+}

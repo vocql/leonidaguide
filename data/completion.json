@@ -1,0 +1,312 @@
+{
+  "version": 2,
+  "verified": false,
+  "source": "Requirement names and totals copied from the in-game Progress > Stats > 100% Completion screen (General tab).",
+  "note": "Item names and totals match the in-game 100% Completion screen. Rockstar does not show how much each item counts toward 100%, so every item is weighted equally and the overall percentage is an ESTIMATE. The in-game list may contain rows that were not visible in the reference screenshots \u2014 add them here with the same format.",
+  "groups": [
+    {
+      "id": "story-tasks",
+      "name": "Story & Tasks"
+    },
+    {
+      "id": "exploration-activities",
+      "name": "Exploration & Activities"
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "story-completion",
+      "name": "Story Completion",
+      "group": "story-tasks",
+      "type": "percent",
+      "target": 100,
+      "weight": 1
+    },
+    {
+      "id": "optional-tasks-completed",
+      "name": "Optional Tasks Completed",
+      "group": "story-tasks",
+      "type": "count",
+      "target": 100,
+      "weight": 1
+    },
+    {
+      "id": "gang-operations-cleared",
+      "name": "Gang Operations Cleared",
+      "group": "story-tasks",
+      "type": "count",
+      "target": 39,
+      "weight": 1,
+      "mapCategory": "illegal-operations"
+    },
+    {
+      "id": "bank-jobs-fully-completed",
+      "name": "Bank Jobs Fully Completed",
+      "group": "story-tasks",
+      "type": "count",
+      "target": 22,
+      "weight": 1
+    },
+    {
+      "id": "payday-loan-jobs-fully-completed",
+      "name": "Payday Loan Jobs Fully Completed",
+      "group": "story-tasks",
+      "type": "count",
+      "target": 7,
+      "weight": 1
+    },
+    {
+      "id": "smash-n-grabs-fully-completed",
+      "name": "Smash 'N' Grabs Fully Completed",
+      "group": "story-tasks",
+      "type": "count",
+      "target": 34,
+      "weight": 1
+    },
+    {
+      "id": "stick-ups-fully-completed",
+      "name": "Stick Ups Fully Completed",
+      "group": "story-tasks",
+      "type": "count",
+      "target": 50,
+      "weight": 1
+    },
+    {
+      "id": "narcotics-fenced",
+      "name": "Narcotics Fenced",
+      "group": "story-tasks",
+      "type": "money",
+      "target": 100000,
+      "weight": 1
+    },
+    {
+      "id": "jewelry-fenced",
+      "name": "Jewelry Fenced",
+      "group": "story-tasks",
+      "type": "money",
+      "target": 100000,
+      "weight": 1
+    },
+    {
+      "id": "marked-bills-fenced",
+      "name": "Marked Bills Fenced",
+      "group": "story-tasks",
+      "type": "money",
+      "target": 250000,
+      "weight": 1
+    },
+    {
+      "id": "vaults-hit",
+      "name": "Vaults Hit",
+      "group": "story-tasks",
+      "type": "count",
+      "target": 8,
+      "weight": 1
+    },
+    {
+      "id": "vehicles-fenced",
+      "name": "Vehicles Fenced",
+      "group": "story-tasks",
+      "type": "money",
+      "target": 200000,
+      "weight": 1
+    },
+    {
+      "id": "kenton-sets-completed",
+      "name": "Kenton Sets Completed",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 5,
+      "weight": 1,
+      "mapCategory": "kentons-treasures"
+    },
+    {
+      "id": "collectible-card-sets-found",
+      "name": "Collectible Card Sets Found",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 15,
+      "weight": 1,
+      "mapCategory": "collectible-cards"
+    },
+    {
+      "id": "waink-locations-scanned",
+      "name": "WAiNK Locations Scanned",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 100,
+      "weight": 1,
+      "mapCategory": "waink-locations"
+    },
+    {
+      "id": "underwater-discoveries-found",
+      "name": "Underwater Discoveries Found",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 33,
+      "weight": 1
+    },
+    {
+      "id": "magazines-books-comics-found",
+      "name": "Magazines, Books & Comics Found",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 30,
+      "weight": 1
+    },
+    {
+      "id": "meditation-spots-completed",
+      "name": "Meditation Spots Completed",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 15,
+      "weight": 1
+    },
+    {
+      "id": "cocaine-flamingos-destroyed",
+      "name": "Cocaine Flamingos Destroyed",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 100,
+      "weight": 1
+    },
+    {
+      "id": "unique-playlists-completed",
+      "name": "Unique Playlists Completed",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 2,
+      "weight": 1
+    },
+    {
+      "id": "discovered-styles",
+      "name": "Discovered Styles",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 70,
+      "weight": 1,
+      "mapCategory": "style"
+    },
+    {
+      "id": "unique-races-won",
+      "name": "Unique Races Won",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 30,
+      "weight": 1,
+      "mapCategory": "racing"
+    },
+    {
+      "id": "race-challenge-gold-medals",
+      "name": "Race Challenge Gold Medals",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 10,
+      "weight": 1,
+      "mapCategory": "racing"
+    },
+    {
+      "id": "shooting-range-gold-medals",
+      "name": "Shooting Range Gold Medals",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 42,
+      "weight": 1
+    },
+    {
+      "id": "video-games-played",
+      "name": "Video Games Played",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 4,
+      "weight": 1
+    },
+    {
+      "id": "pool-opponents-defeated",
+      "name": "Pool Opponents Defeated",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 5,
+      "weight": 1
+    },
+    {
+      "id": "mini-golf-locations-played",
+      "name": "Mini Golf Locations Played",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 2,
+      "weight": 1
+    },
+    {
+      "id": "basketball-hoops",
+      "name": "Basketball Hoops",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 90,
+      "weight": 1,
+      "mapCategory": "sports"
+    },
+    {
+      "id": "drone-time-trials-completed",
+      "name": "Drone Time Trials Completed",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 42,
+      "weight": 1
+    },
+    {
+      "id": "stunts-completed",
+      "name": "Stunts Completed",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 300,
+      "weight": 1,
+      "mapCategory": "stunts"
+    },
+    {
+      "id": "challenges-completed",
+      "name": "Challenges Completed",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 70,
+      "weight": 1
+    },
+    {
+      "id": "bret-s-target-decks",
+      "name": "Bret's Target Decks",
+      "group": "exploration-activities",
+      "type": "count",
+      "target": 15,
+      "weight": 1
+    },
+    {
+      "id": "base-model-vehicles",
+      "name": "Base Model Vehicles",
+      "group": "discovery",
+      "type": "count",
+      "target": 200,
+      "weight": 1,
+      "mapCategory": "vehicles"
+    },
+    {
+      "id": "standard-issue-weapons",
+      "name": "Standard Issue Weapons",
+      "group": "discovery",
+      "type": "count",
+      "target": 50,
+      "weight": 1
+    },
+    {
+      "id": "animals",
+      "name": "Animals",
+      "group": "discovery",
+      "type": "count",
+      "target": 100,
+      "weight": 1
+    }
+  ]
+}

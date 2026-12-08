@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "description": "Verified markers for: Locations (all LOCATIONS subcategories). Each marker needs a unique id, a category id and subcategory id from categories.json, and x/y pixel coordinates on the reference map image.",
+  "markers": []
+}

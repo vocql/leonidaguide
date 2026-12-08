@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "files": [
+    "locations.json",
+    "robberies.json",
+    "vehicles.json",
+    "collectibles.json",
+    "activities.json",
+    "exploration.json",
+    "stunts.json",
+    "racing.json",
+    "sports.json",
+    "treasures.json",
+    "other.json"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "description": "Verified markers for: Kenton's Treasures. Each marker needs a unique id, a category id and subcategory id from categories.json, and x/y pixel coordinates on the reference map image.",
+  "markers": [
+    {
+      "id": "kenton-la-noche",
+      "name": "Kenton Set: Nuestra Señora de la Noche",
+      "category": "kentons-treasures",
+      "subcategory": "treasure-locations",
+      "description": "Shipwreck southeast of the southern tip of Key Lento. 7 treasures to find with scuba gear and the metal detector.",
+      "requirements": "Unlocks after the Chapter 1 mission Island Dreams. Kenton reveals new dive sites as you hand in completed sets. 100% needs 5 of the 7 sets.",
+      "source": "Site names: KeenGamer and PowerPyx dive-site guides (Dec 2026). Treasure counts: KeenGamer; the 41-treasure total also appears on TheGamesWiki."
+    },
+    {
+      "id": "kenton-etica-laxa",
+      "name": "Kenton Set: Nuestra Señora de la Ética Laxa",
+      "category": "kentons-treasures",
+      "subcategory": "treasure-locations",
+      "description": "Shipwreck south of La Noche, off Abismo Key. 5 treasures to find with scuba gear and the metal detector.",
+      "requirements": "Unlocks after the Chapter 1 mission Island Dreams. Kenton reveals new dive sites as you hand in completed sets. 100% needs 5 of the 7 sets.",
+      "source": "Site names: KeenGamer and PowerPyx dive-site guides (Dec 2026). Treasure counts: KeenGamer; the 41-treasure total also appears on TheGamesWiki."
+    },
+    {
+      "id": "kenton-cinco-torres",
+      "name": "Kenton Set: Urca de Cinco Torres",
+      "category": "kentons-treasures",
+      "subcategory": "treasure-locations",
+      "description": "Shallow shipwreck off southeastern Key Lento, just east of the small hooked island. 6 treasures to find with scuba gear and the metal detector.",
+      "requirements": "Unlocks after the Chapter 1 mission Island Dreams. Kenton reveals new dive sites as you hand in completed sets. 100% needs 5 of the 7 sets.",
+      "source": "Site names: KeenGamer and PowerPyx dive-site guides (Dec 2026). Treasure counts: KeenGamer; the 41-treasure total also appears on TheGamesWiki."
+    },
+    {
+      "id": "kenton-lujuriosa",
+      "name": "Kenton Set: Nuestra Señora Lujuriosa",
+      "category": "kentons-treasures",
+      "subcategory": "treasure-locations",
+      "description": "Shipwreck southwest of the hooked island, between it and the longer island to the south. 6 treasures to find with scuba gear and the metal detector.",
+      "requirements": "Unlocks after the Chapter 1 mission Island Dreams. Kenton reveals new dive sites as you hand in completed sets. 100% needs 5 of the 7 sets.",
+      "source": "Site names: KeenGamer and PowerPyx dive-site guides (Dec 2026). Treasure counts: KeenGamer; the 41-treasure total also appears on TheGamesWiki."
+    },
+    {
+      "id": "kenton-santa-sierra",
+      "name": "Kenton Set: Urca de Santa Sierra",
+      "category": "kentons-treasures",
+      "subcategory": "treasure-locations",
+      "description": "The farthest wreck east of Key Lento, beyond Cinco Torres and Lujuriosa. 6 treasures to find with scuba gear and the metal detector.",
+      "requirements": "Unlocks after the Chapter 1 mission Island Dreams. Kenton reveals new dive sites as you hand in completed sets. 100% needs 5 of the 7 sets.",
+      "source": "Site names: KeenGamer and PowerPyx dive-site guides (Dec 2026). Treasure counts: KeenGamer; the 41-treasure total also appears on TheGamesWiki."
+    },
+    {
+      "id": "kenton-belpoint-strait",
+      "name": "Kenton Set: Belpoint Strait",
+      "category": "kentons-treasures",
+      "subcategory": "treasure-locations",
+      "description": "Deep dive with no wreck, off the southern tip of Belpoint, west of Bobcat Bight. 5 treasures to find with scuba gear and the metal detector.",
+      "requirements": "Unlocks after the Chapter 1 mission Island Dreams. Kenton reveals new dive sites as you hand in completed sets. 100% needs 5 of the 7 sets.",
+      "source": "Site names: KeenGamer and PowerPyx dive-site guides (Dec 2026). Treasure counts: KeenGamer; the 41-treasure total also appears on TheGamesWiki."
+    },
+    {
+      "id": "kenton-bobcat-dive-site",
+      "name": "Kenton Set: Bobcat Dive Site",
+      "category": "kentons-treasures",
+      "subcategory": "treasure-locations",
+      "description": "Dive spot with no wreck, west of Bobcat Key on the southwestern side of the map. Boats are available at Watson Bay or Capri. 6 treasures to find with scuba gear and the metal detector.",
+      "requirements": "Unlocks after the Chapter 1 mission Island Dreams. Kenton reveals new dive sites as you hand in completed sets. 100% needs 5 of the 7 sets.",
+      "source": "Site names: KeenGamer and PowerPyx dive-site guides (Dec 2026). Treasure counts: KeenGamer; the 41-treasure total also appears on TheGamesWiki."
+    }
+  ]
+}
